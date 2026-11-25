@@ -177,6 +177,23 @@ document.querySelectorAll('.check-table').forEach(wrap => {
   if (saved.checked) check();
 });
 
+/* Teil-Tabellen übertragen: <select data-von="quelle:index"> übernimmt Einträge, solange es leer ist oder noch den alten Quellwert hat */
+document.querySelectorAll('select[data-von]').forEach(t => {
+  const [src, idx] = t.dataset.von.split(':');
+  const srcWrap = document.querySelector('.check-table[data-key="' + src + '"]');
+  const tWrap = t.closest('.check-table');
+  const tKey = 'tabelle:' + (tWrap ? tWrap.dataset.key : '');
+  const persist = () => { if (!tWrap) return; const st = store[tKey] = store[tKey] || {}; st.vals = [...tWrap.querySelectorAll('select')].map(x => x.value); saveStore(); };
+  const srcVal = () => ((store['tabelle:' + src] || {}).vals || [])[+idx] || '';
+  if (!t.value && srcVal()) { t.value = srcVal(); persist(); }
+  if (!srcWrap) return;
+  const ss = srcWrap.querySelectorAll('select')[+idx]; if (!ss) return;
+  let last = ss.value;
+  const sync = () => { if (!t.value || t.value === last) { t.value = ss.value; t.classList.remove('ok', 'bad'); persist(); } last = ss.value; };
+  ss.addEventListener('change', sync);
+  srcWrap.querySelector('.ct-solve')?.addEventListener('click', sync);
+});
+
 /* ---------- Reihenfolge-Aufgaben ---------- */
 document.querySelectorAll('.order-task').forEach(t => {
   const key = 'reihe:' + t.dataset.key;
