@@ -125,11 +125,11 @@
       </div>
       <h4 style="margin-top:16px;">Messprotokoll</h4>
       <div class="table-scroll"><table class="data-table vk-tabelle">
-        <thead><tr><th></th><th>Stoff</th><th>Halbstrukturformel</th><th>Molare Masse</th><th>tiefste Temperatur</th><th>Abkühlung ΔT</th></tr></thead>
-        <tbody id="vkTabelle"><tr><td colspan="6" class="vk-leer">Noch keine Messung. Wählen Sie einen Stoff und starten Sie die Messung.</td></tr></tbody>
+        <thead><tr><th></th><th>Stoff</th><th>Halbstrukturformel</th><th>Molare Masse</th><th>tiefste Temperatur</th><th>Abkühlung ΔT</th><th>vollständig verdunstet</th></tr></thead>
+        <tbody id="vkTabelle"><tr><td colspan="7" class="vk-leer">Noch keine Messung. Wählen Sie einen Stoff und starten Sie die Messung.</td></tr></tbody>
       </table></div>
     </div>
-    <div class="widget-caption">Raumtemperatur 22.0&nbsp;°C. Gemessen wird 3 Minuten lang, im Zeitraffer. Bewegen Sie die Maus über das Diagramm, um Werte abzulesen. Die Kurven sind nach typischen Messwerten aus dem Schullabor modelliert.</div>
+    <div class="widget-caption">Raumtemperatur 22.0&nbsp;°C. Gemessen wird 3 Minuten lang, im Zeitraffer. Bewegen Sie die Maus über das Diagramm, um Werte abzulesen. Achten Sie auch darauf, was mit der Temperatur passiert, wenn das Filterpapier trocken ist. Die Kurven sind nach typischen Messwerten aus dem Schullabor modelliert.</div>
   </div>
 
   <div class="aufgabe"><div class="aufgabe-label">Auswerten</div>
@@ -271,7 +271,7 @@
     </table></div>
     <div class="sim-controls"><button class="btn primary ct-check">Prüfen</button><button class="btn ct-solve" disabled>Lösung ab 9 richtigen</button><span class="ct-msg"></span></div>
   </div>
-  <div class="notiz-box" data-key="vk-erklaerung" data-label="Erklären Sie mit den zwischenmolekularen Kräften: (a) Warum kühlt Pentan stärker ab als Hexan und Heptan? (b) Warum kühlt Butanol viel weniger ab als das gleich grosse Pentan? (c) Warum kühlt Wasser kaum ab, obwohl seine Moleküle die kleinsten sind?"></div>
+  <div class="notiz-box" data-key="vk-erklaerung" data-label="Erklären Sie mit den zwischenmolekularen Kräften: (a) Warum kühlt Pentan stärker ab als Hexan und Heptan – und warum ist es schneller verdunstet? (b) Warum kühlt Butanol viel weniger ab als das gleich grosse Pentan? (c) Warum kühlt Wasser kaum ab, obwohl seine Moleküle die kleinsten sind?"></div>
   </div>
 
   <div class="quiz-section">
@@ -1061,9 +1061,9 @@ document.querySelectorAll('.kt').forEach(k => {
   // dT: Abkühlung in K · tau: Abkühlzeit in s · dry: Filterpapier trocken nach … s (null = nicht innerhalb 3 min)
   const STOFFE = [
     { id: 'pentan',   g: 'Alkane',   n: 'Pentan',   f: 'C<sub>5</sub>H<sub>12</sub>', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>', M: 72, dT: 17.2, tau: 11, dry: 55,  c: '#c2410c' },
-    { id: 'hexan',    g: 'Alkane',   n: 'Hexan',    f: 'C<sub>6</sub>H<sub>14</sub>', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>', M: 86, dT: 11.8, tau: 14, dry: 95,  c: '#ea8a3c' },
+    { id: 'hexan',    g: 'Alkane',   n: 'Hexan',    f: 'C<sub>6</sub>H<sub>14</sub>', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>', M: 86, dT: 11.8, tau: 14, dry: 100,  c: '#ea8a3c' },
     { id: 'heptan',   g: 'Alkane',   n: 'Heptan',   f: 'C<sub>7</sub>H<sub>16</sub>', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>', M: 100, dT: 7.0, tau: 18, dry: null, c: '#e9b949' },
-    { id: 'methanol', g: 'Alkohole', n: 'Methanol', f: 'CH<sub>3</sub>OH', hs: 'CH<sub>3</sub>–OH', M: 32, dT: 13.0, tau: 13, dry: 110, c: '#1d4ed8' },
+    { id: 'methanol', g: 'Alkohole', n: 'Methanol', f: 'CH<sub>3</sub>OH', hs: 'CH<sub>3</sub>–OH', M: 32, dT: 13.0, tau: 13, dry: 90, c: '#1d4ed8' },
     { id: 'ethanol',  g: 'Alkohole', n: 'Ethanol',  f: 'C<sub>2</sub>H<sub>5</sub>OH', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–OH', M: 46, dT: 9.0, tau: 16, dry: 165, c: '#3b82c4' },
     { id: 'propanol', g: 'Alkohole', n: 'Propanol', f: 'C<sub>3</sub>H<sub>7</sub>OH', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–OH', M: 60, dT: 5.0, tau: 20, dry: null, c: '#6aa5d8' },
     { id: 'butanol',  g: 'Alkohole', n: 'Butanol',  f: 'C<sub>4</sub>H<sub>9</sub>OH', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–OH', M: 74, dT: 2.4, tau: 24, dry: null, c: '#86b3dc' },
@@ -1161,7 +1161,7 @@ document.querySelectorAll('.kt').forEach(k => {
 
   // ---------- Apparat: Sensor mit Filterpapier und Anzeige ----------
   let dampf = [];
-  function zeichneApparat(T, rate, nass) {
+  function zeichneApparat(T, rate, nass, laufend) {
     const s = byId[wahl];
     app.innerHTML = `
       <rect x="20" y="8" width="110" height="44" rx="8" class="vk-display"/>
@@ -1169,7 +1169,8 @@ document.querySelectorAll('.kt').forEach(k => {
       <line x1="75" y1="52" x2="75" y2="70" class="vk-kabel"/>
       <rect x="69" y="70" width="12" height="120" rx="5" class="vk-sensor"/>
       <rect x="64" y="150" width="22" height="58" rx="4" fill="${nass ? s.c : '#f4f1ea'}" fill-opacity="${nass ? 0.35 : 1}" class="vk-papier"/>
-      <text x="75" y="248" text-anchor="middle" class="vk-ax">Filterpapier</text>
+      <text x="75" y="232" text-anchor="middle" class="vk-ax">Filterpapier</text>
+      <text x="75" y="250" text-anchor="middle" class="vk-ax" font-weight="600">${laufend ? (nass ? 'nass' : 'trocken') : ''}</text>
       <g id="vkDampf"></g>`;
     const g = app.querySelector('#vkDampf');
     dampf.forEach(d => { const c = document.createElementNS(NS, 'circle'); c.setAttribute('cx', d.x); c.setAttribute('cy', d.y); c.setAttribute('r', 2.6); c.setAttribute('fill', s.c); c.setAttribute('opacity', d.o); g.appendChild(c); });
@@ -1189,12 +1190,12 @@ document.querySelectorAll('.kt').forEach(k => {
       if (nass && Math.random() < s.dT / 18) dampf.push({ x: 66 + Math.random() * 18, y: 150 + Math.random() * 56, o: 0.9 });
       dampf.forEach(d => { d.y -= 1.2; d.x += (Math.random() - 0.5) * 2.4; d.o -= 0.012; });
       dampf = dampf.filter(d => d.o > 0 && d.y > 60);
-      zeichneApparat(T, 0, nass);
+      zeichneApparat(T, 0, nass, true);
       zeichneKurven({ id: s.id, s, t });
       if (t < TMAX) { laeuft = requestAnimationFrame(schritt); return; }
       laeuft = null; dampf = [];
       st.gemessen.push(s.id); saveStore();
-      zeichneKurven(); tabelle(); zeigeWahl(); zeichneApparat(temp(s, TMAX), 0, nass);
+      zeichneKurven(); tabelle(); zeigeWahl(); zeichneApparat(temp(s, TMAX), 0, nass, true);
       $id('vkStart').disabled = false;
       $id('vkStatus').textContent = st.gemessen.length + ' von 9 Stoffen gemessen.';
     }
@@ -1202,10 +1203,10 @@ document.querySelectorAll('.kt').forEach(k => {
   }
   function tabelle() {
     const tb = $id('vkTabelle');
-    if (!st.gemessen.length) { tb.innerHTML = '<tr><td colspan="6" class="vk-leer">Noch keine Messung. Wählen Sie einen Stoff und starten Sie die Messung.</td></tr>'; return; }
+    if (!st.gemessen.length) { tb.innerHTML = '<tr><td colspan="7" class="vk-leer">Noch keine Messung. Wählen Sie einen Stoff und starten Sie die Messung.</td></tr>'; return; }
     tb.innerHTML = st.gemessen.map(id => {
       const s = byId[id], tmin = Math.min(...kurve(s).map(p => p[1]));
-      return '<tr><td><i class="vk-swatch" style="background:' + s.c + '"></i></td><td><strong>' + s.n + '</strong></td><td class="vk-hs">' + s.hs + '</td><td>' + s.M + ' g/mol</td><td>' + tmin.toFixed(1) + ' °C</td><td><strong>' + (T0 - tmin).toFixed(1) + ' K</strong></td></tr>';
+      return '<tr><td><i class="vk-swatch" style="background:' + s.c + '"></i></td><td><strong>' + s.n + '</strong></td><td class="vk-hs">' + s.hs + '</td><td>' + s.M + ' g/mol</td><td>' + tmin.toFixed(1) + ' °C</td><td><strong>' + (T0 - tmin).toFixed(1) + ' K</strong></td><td>' + (s.dry ? 'nach ca. ' + s.dry + ' s' : 'nicht innerhalb von 3 min') + '</td></tr>';
     }).join('');
   }
   $id('vkStart').addEventListener('click', messen);
@@ -1223,6 +1224,14 @@ renderChoices('vkFragen', [
     options: [{ v: 'schwach', l: 'Pentan-Moleküle ziehen sich schwächer an als Heptan-Moleküle.' }, { v: 'stark', l: 'Pentan-Moleküle ziehen sich stärker an als Heptan-Moleküle.' }, { v: 'nichts', l: 'Die Abkühlung sagt nichts über die Anziehung aus.' }],
     ok: 'Genau – und das ist der Schlüssel für alle weiteren Fragen: <strong>schwache Anziehung</strong> → die Moleküle reissen sich leicht von ihren Nachbarn los → <strong>viele Moleküle verdunsten pro Sekunde</strong> → sie nehmen dem Sensor viel Energie weg → <strong>starke Abkühlung</strong>. Ein grosses ΔT bedeutet also schwache Anziehung, ein kleines ΔT starke Anziehung.',
     no: 'Denken Sie an ein einzelnes Molekül an der Oberfläche: Was muss es überwinden, um zu verdunsten? Und wenn das leicht geht – verdunsten dann viele oder wenige Moleküle pro Sekunde? Jedes verdunstende Molekül nimmt dem Sensor Energie weg.' },
+  { p: '<strong>Der Kurvenverlauf:</strong> Bei Pentan steigt die Temperatur nach etwa einer Minute wieder an, bei Butanol bleibt sie tief. Woran liegt das?', a: 'weg',
+    options: [{ v: 'weg', l: 'Das Pentan ist vollständig verdunstet. Ohne Verdunstung wird dem Sensor keine Energie mehr entzogen – die Raumluft erwärmt ihn wieder.' }, { v: 'reakt', l: 'Pentan reagiert mit dem Sauerstoff der Luft und gibt dabei Wärme ab.' }, { v: 'fehler', l: 'Das ist ein Messfehler des Sensors.' }],
+    ok: 'Richtig. Schauen Sie die Spalte «vollständig verdunstet» im Messprotokoll an: Solange das Filterpapier nass ist, kühlt der Sensor. Ist es trocken, nähert sich die Temperatur wieder der Raumtemperatur.',
+    no: 'Beobachten Sie während einer Pentan-Messung das Filterpapier am Sensor. Was passiert genau dann, wenn die Temperatur wieder steigt?' },
+  { p: '<strong>Die Dauer:</strong> Pentan ist nach etwa 55 s vollständig verdunstet, Ethanol nach etwa 165 s, Butanol und Wasser auch nach 3 Minuten noch nicht. Was sagt die Dauer über die Anziehung aus?', a: 'kurz',
+    options: [{ v: 'kurz', l: 'Je schneller ein Stoff vollständig verdunstet ist, desto schwächer ziehen sich seine Moleküle an.' }, { v: 'lang', l: 'Je schneller ein Stoff vollständig verdunstet ist, desto stärker ziehen sich seine Moleküle an.' }, { v: 'menge', l: 'Die Dauer hängt nur davon ab, wie viel Flüssigkeit im Papier war.' }],
+    ok: 'Genau. Die Dauer bestätigt die Abkühlung: Die Stoffe mit dem grössten ΔT sind auch am schnellsten weg. Zwei unabhängige Beobachtungen führen zum selben Schluss.',
+    no: 'Bei allen Messungen war gleich viel Flüssigkeit im Papier. Welche Moleküle können sich schneller von ihren Nachbarn losreissen?' },
   { p: '<strong>Alkane:</strong> Vergleichen Sie Pentan, Hexan und Heptan. Was schliessen Sie für die Anziehung zwischen den Molekülen?', a: 'gross',
     options: [{ v: 'gross', l: 'Je grösser das Molekül, desto stärker ziehen sich die Moleküle an.' }, { v: 'klein', l: 'Je grösser das Molekül, desto schwächer ziehen sich die Moleküle an.' }, { v: 'egal', l: 'Die Grösse der Moleküle spielt keine Rolle.' }],
     ok: 'Richtig. Je grösser das Molekül, desto kleiner ΔT – desto stärker halten die Moleküle zusammen. Alkane sind unpolar, trotzdem ziehen sie sich an. Wie das geht, sehen Sie in 11.4.',
