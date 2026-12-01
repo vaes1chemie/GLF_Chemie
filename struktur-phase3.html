@@ -1219,12 +1219,16 @@ document.querySelectorAll('.kt').forEach(k => {
 })();
 
 renderChoices('vkFragen', [
-  { p: '<strong>Alkane:</strong> Vergleichen Sie Pentan, Hexan und Heptan. Was stellen Sie fest?', a: 'gross',
-    options: [{ v: 'gross', l: 'Je grösser das Molekül, desto weniger kühlt der Sensor ab.' }, { v: 'klein', l: 'Je grösser das Molekül, desto stärker kühlt der Sensor ab.' }, { v: 'egal', l: 'Die Grösse der Moleküle spielt keine Rolle.' }],
-    ok: 'Richtig. Grosse Alkan-Moleküle halten stärker zusammen und verdunsten langsamer. Alkane sind unpolar – trotzdem ziehen sie sich an. Wie das geht, sehen Sie in 11.4.',
-    no: 'Schauen Sie ins Messprotokoll: Ordnen Sie die drei Alkane nach ihrer molaren Masse und vergleichen Sie ΔT.' },
+  { p: '<strong>Die Messdaten lesen:</strong> Pentan kühlt den Sensor stärker ab als Heptan. Was bedeutet das für die Anziehung zwischen den Molekülen?', a: 'schwach',
+    options: [{ v: 'schwach', l: 'Pentan-Moleküle ziehen sich schwächer an als Heptan-Moleküle.' }, { v: 'stark', l: 'Pentan-Moleküle ziehen sich stärker an als Heptan-Moleküle.' }, { v: 'nichts', l: 'Die Abkühlung sagt nichts über die Anziehung aus.' }],
+    ok: 'Genau – und das ist der Schlüssel für alle weiteren Fragen: <strong>schwache Anziehung</strong> → die Moleküle reissen sich leicht von ihren Nachbarn los → <strong>viele Moleküle verdunsten pro Sekunde</strong> → sie nehmen dem Sensor viel Energie weg → <strong>starke Abkühlung</strong>. Ein grosses ΔT bedeutet also schwache Anziehung, ein kleines ΔT starke Anziehung.',
+    no: 'Denken Sie an ein einzelnes Molekül an der Oberfläche: Was muss es überwinden, um zu verdunsten? Und wenn das leicht geht – verdunsten dann viele oder wenige Moleküle pro Sekunde? Jedes verdunstende Molekül nimmt dem Sensor Energie weg.' },
+  { p: '<strong>Alkane:</strong> Vergleichen Sie Pentan, Hexan und Heptan. Was schliessen Sie für die Anziehung zwischen den Molekülen?', a: 'gross',
+    options: [{ v: 'gross', l: 'Je grösser das Molekül, desto stärker ziehen sich die Moleküle an.' }, { v: 'klein', l: 'Je grösser das Molekül, desto schwächer ziehen sich die Moleküle an.' }, { v: 'egal', l: 'Die Grösse der Moleküle spielt keine Rolle.' }],
+    ok: 'Richtig. Je grösser das Molekül, desto kleiner ΔT – desto stärker halten die Moleküle zusammen. Alkane sind unpolar, trotzdem ziehen sie sich an. Wie das geht, sehen Sie in 11.4.',
+    no: 'Ordnen Sie die drei Alkane nach ihrer molaren Masse und vergleichen Sie ΔT. Denken Sie an Frage 1: Kleines ΔT heisst starke Anziehung.' },
   { p: '<strong>Alkohole:</strong> Gilt derselbe Trend auch für Methanol, Ethanol, Propanol und Butanol?', a: 'ja',
-    options: [{ v: 'ja', l: 'Ja – auch hier kühlen die grösseren Moleküle weniger ab.' }, { v: 'nein', l: 'Nein – bei den Alkoholen ist es umgekehrt.' }],
+    options: [{ v: 'ja', l: 'Ja – auch hier kühlen die grösseren Moleküle weniger ab, sie ziehen sich also stärker an.' }, { v: 'nein', l: 'Nein – bei den Alkoholen ist es umgekehrt.' }],
     ok: 'Genau. Die Grösse des Moleküls wirkt bei allen Stoffen: Mehr Elektronen und mehr Oberfläche bedeuten mehr Anziehung.',
     no: 'Vergleichen Sie ΔT von Methanol (32 g/mol) bis Butanol (74 g/mol).' },
   { p: '<strong>Pentan gegen Butanol:</strong> Die Moleküle sind fast gleich gross. Trotzdem kühlt Butanol viel weniger ab. Was schliessen Sie daraus?', a: 'oh',
