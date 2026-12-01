@@ -6,7 +6,7 @@
 <title>Struktur & Eigenschaften – Phase 3</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700&family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="struktur.css?v=20261120c">
+<link rel="stylesheet" href="struktur.css?v=20261201a">
 </head>
 <body>
 <div class="layout">
@@ -25,7 +25,7 @@
   <a href="struktur-phase2.html#L9" class="nav-item" data-dl="DL5"><span class="nav-dot"></span><span>L9 – Verformbar oder spröde?</span></a>
   <a href="struktur-phase2.html#L10" class="nav-item" data-dl="DL5"><span class="nav-dot"></span><span>L10 – Kristalle und Vergleich</span></a>
   <div class="sidebar-phase">Phase 3 · Moleküle</div>
-  <a href="#L11" class="nav-item nav-lab" data-dl="DL6"><span class="nav-dot"></span><span>L11–12 – Polarität und ZMK<span class="nav-dl">Doppellektion · Labor</span></span></a>
+  <a href="#L11" class="nav-item nav-lab" data-dl="DL6"><span class="nav-dot"></span><span>L11–12 – Polarität und ZMK<span class="nav-dl">Doppellektion<span data-variante="DL6:labor"> · Labor</span></span></span></a>
   <a href="#L13" class="nav-item" data-dl="DL7"><span class="nav-dot"></span><span>L13 – Siedepunkte vorhersagen</span></a>
   <a href="#L14" class="nav-item" data-dl="DL7"><span class="nav-dot"></span><span>L14 – Wasser und Kohlenstoff</span></a>
   <a href="#zusammenfassung" class="nav-item" data-dl="DL7"><span class="nav-dot"></span>Zusammenfassung</a>
@@ -44,9 +44,9 @@
   <p class="subtitle">Polare Bindungen, Dipole und zwischenmolekulare Kräfte – und warum Wasser bei Raumtemperatur flüssig ist</p>
   <div class="dl-plan">
     <div class="dl-card" data-dl="DL6">
-      <div class="dl-tag">Doppellektion 6 · L11–12 · Labor</div>
+      <div class="dl-tag">Doppellektion 6 · L11–12<span data-variante="DL6:labor"> · Labor</span></div>
       <div class="dl-title">Polarität und zwischenmolekulare Kräfte</div>
-      <div class="dl-desc">Verdunstungskälte im Labor, Ladungsschwerpunkte und die drei zwischenmolekularen Kräfte hier auf der Website.</div>
+      <div class="dl-desc">Verdunstungskälte <span data-variante="DL6:labor">im Labor</span><span data-variante="DL6:ohne-labor">als Simulation</span>, Ladungsschwerpunkte und die drei zwischenmolekularen Kräfte hier auf der Website.</div>
     </div>
     <div class="dl-card" data-dl="DL7">
       <div class="dl-tag">Doppellektion 7 · L13 + L14</div>
@@ -67,7 +67,7 @@
 <!-- ============================================================ -->
 <section id="L11" data-dl="DL6">
   <div class="lesson-header">
-    <div class="lesson-number">Lektion 11–12 · Doppellektion Labor</div>
+    <div class="lesson-number">Lektion 11–12 · Doppellektion<span data-variante="DL6:labor"> Labor</span></div>
     <h2>Polarität und zwischenmolekulare Kräfte</h2>
   </div>
 
@@ -77,6 +77,7 @@
     <li>Sie können erklären, warum ein Stoff mit schwachen zwischenmolekularen Kräften schneller verdunstet.</li>
   </ul></div>
 
+  <div data-variante="DL6:labor">
   <h3>11.1 Labor: Verdunstungskälte <span class="tag-gemeinsam">Halbklasse</span></h3>
   <div class="lab-box"><div class="experiment-label">Labor</div>
     <p>Die eine Hälfte der Klasse misst im Labor, wie stark verschiedene Flüssigkeiten beim Verdunsten abkühlen. Die andere Hälfte arbeitet hier 11.2 bis 11.6 durch – nach 35 Minuten wird gewechselt. Die Versuchsanleitung erhalten Sie im Labor.</p>
@@ -85,6 +86,57 @@
   <div class="notiz-box" data-key="verdunstung" data-label="Ihre Messwerte (tiefste Temperatur pro Flüssigkeit)"></div>
   <div class="aufgabe"><div class="aufgabe-label">Auswerten</div>
     <div id="verdFragen"></div>
+  </div>
+  </div>
+
+  <div data-variante="DL6:ohne-labor">
+  <h3>11.1 Simulation: Verdunstungskälte <span class="tag-selbst">selbstständig</span></h3>
+  <p>Wer nass aus dem Schwimmbad kommt, friert – auch an einem warmen Tag. Das Wasser auf der Haut verdunstet, und dafür brauchen die Moleküle Energie. Diese Energie nehmen sie der Haut weg. Man nennt das <strong>Verdunstungskälte</strong>.</p>
+  <p>Im Labor misst man die Verdunstungskälte so: Ein Temperatursensor wird mit Filterpapier umwickelt, kurz in eine Flüssigkeit getaucht und wieder herausgezogen. Während die Flüssigkeit verdunstet, sinkt die Temperatur am Sensor. <strong>Je schneller ein Stoff verdunstet, desto stärker kühlt der Sensor ab.</strong> Ein Molekül kann aber nur in die Luft entweichen, wenn es sich von seinen Nachbarn losreisst. Die Abkühlung verrät also, wie stark sich die Moleküle gegenseitig anziehen.</p>
+
+  <div class="widget">
+    <div class="widget-header"><span class="widget-title">Ihre Vorhersage</span><span class="widget-badge">VORHERSAGE</span></div>
+    <div class="widget-body">
+      <p style="margin-bottom:10px;">Pentan (<span class="f">C<sub>5</sub>H<sub>12</sub></span>, 72&nbsp;g/mol) und Butanol (<span class="f">C<sub>4</sub>H<sub>9</sub>OH</span>, 74&nbsp;g/mol) haben fast gleich grosse Moleküle. Welcher Stoff kühlt den Sensor stärker ab?</p>
+      <div class="predict" data-key="pentan-butanol">
+        <div class="tool-options">
+          <button class="tool-btn" data-v="pentan">Pentan</button>
+          <button class="tool-btn" data-v="butanol">Butanol</button>
+          <button class="tool-btn" data-v="gleich">Beide etwa gleich – die Moleküle sind ja gleich gross.</button>
+        </div>
+      </div>
+    </div>
+    <div class="widget-caption">Ihre Vorhersage wird gespeichert. Prüfen Sie sie mit der Messstation.</div>
+  </div>
+
+  <div class="widget">
+    <div class="widget-header"><span class="widget-title">Messstation Verdunstungskälte</span><span class="widget-badge">SIMULATION</span></div>
+    <div class="widget-body">
+      <div class="vk-gruppen" id="vkStoffe"></div>
+      <div class="vk-info" id="vkInfo"></div>
+      <div class="vk-stage">
+        <svg id="vkApparat" class="vk-apparat" viewBox="0 0 150 260" aria-label="Temperatursensor mit Filterpapier"></svg>
+        <svg id="vkChart" class="vk-chart" viewBox="0 0 560 320" aria-label="Temperatur-Zeit-Diagramm"></svg>
+      </div>
+      <div class="sim-controls">
+        <button class="btn primary" id="vkStart" type="button">Messung starten</button>
+        <button class="btn" id="vkReset" type="button">Alle Messungen löschen</button>
+        <span class="vk-status" id="vkStatus"></span>
+      </div>
+      <h4 style="margin-top:16px;">Messprotokoll</h4>
+      <div class="table-scroll"><table class="data-table vk-tabelle">
+        <thead><tr><th></th><th>Stoff</th><th>Halbstrukturformel</th><th>Molare Masse</th><th>tiefste Temperatur</th><th>Abkühlung ΔT</th></tr></thead>
+        <tbody id="vkTabelle"><tr><td colspan="6" class="vk-leer">Noch keine Messung. Wählen Sie einen Stoff und starten Sie die Messung.</td></tr></tbody>
+      </table></div>
+    </div>
+    <div class="widget-caption">Raumtemperatur 22.0&nbsp;°C. Gemessen wird 3 Minuten lang, im Zeitraffer. Bewegen Sie die Maus über das Diagramm, um Werte abzulesen. Die Kurven sind nach typischen Messwerten aus dem Schullabor modelliert.</div>
+  </div>
+
+  <div class="aufgabe"><div class="aufgabe-label">Auswerten</div>
+    <p>Messen Sie alle neun Stoffe. Vergleichen Sie dann jeweils Stoffe, die sich nur in <em>einem</em> Merkmal unterscheiden.</p>
+    <div id="vkFragen"></div>
+  </div>
+  <div class="notiz-box" data-key="vk-fazit" data-label="Ihr Fazit: Wovon hängt es ab, wie stark sich Moleküle anziehen? Halten Sie Ihre Vermutungen fest – in 11.3 bis 11.5 erfahren Sie, wie man diese Anziehungen nennt."></div>
   </div>
 
   <h3>11.2 Polare Bindungen – aber ist das Molekül ein Dipol? <span class="tag-selbst">selbstständig</span></h3>
@@ -206,6 +258,22 @@
     </ul>
   </div>
 
+  <div data-variante="DL6:ohne-labor">
+  <h3>11.7 Zurück zu den Messdaten <span class="tag-selbst">selbstständig</span></h3>
+  <p>Jetzt kennen Sie die Namen der Anziehungskräfte. Prüfen Sie für die Stoffe aus der Messstation, welche Kräfte zwischen ihren Molekülen wirken. Achten Sie bei Aceton auf die polare C=O-Bindung – das O-Atom trägt aber kein H-Atom.</p>
+  <div class="check-table" data-key="vk-zmk">
+    <div class="table-scroll"><table class="data-table">
+      <tr><th>Stoff</th><th>Van der Waals</th><th>Dipol-Dipol</th><th>H-Brücken</th></tr>
+      <tr><td>Pentan <span class="f">C<sub>5</sub>H<sub>12</sub></span></td><td><select data-answer="ja"><option>ja</option><option>nein</option></select></td><td><select data-answer="nein"><option>ja</option><option>nein</option></select></td><td><select data-answer="nein"><option>ja</option><option>nein</option></select></td></tr>
+      <tr><td>Aceton <span class="f">CH<sub>3</sub>COCH<sub>3</sub></span></td><td><select data-answer="ja"><option>ja</option><option>nein</option></select></td><td><select data-answer="ja"><option>ja</option><option>nein</option></select></td><td><select data-answer="nein"><option>ja</option><option>nein</option></select></td></tr>
+      <tr><td>Butanol <span class="f">C<sub>4</sub>H<sub>9</sub>OH</span></td><td><select data-answer="ja"><option>ja</option><option>nein</option></select></td><td><select data-answer="ja"><option>ja</option><option>nein</option></select></td><td><select data-answer="ja"><option>ja</option><option>nein</option></select></td></tr>
+      <tr><td>Wasser <span class="f">H<sub>2</sub>O</span></td><td><select data-answer="ja"><option>ja</option><option>nein</option></select></td><td><select data-answer="ja"><option>ja</option><option>nein</option></select></td><td><select data-answer="ja"><option>ja</option><option>nein</option></select></td></tr>
+    </table></div>
+    <div class="sim-controls"><button class="btn primary ct-check">Prüfen</button><button class="btn ct-solve" disabled>Lösung ab 9 richtigen</button><span class="ct-msg"></span></div>
+  </div>
+  <div class="notiz-box" data-key="vk-erklaerung" data-label="Erklären Sie mit den zwischenmolekularen Kräften: (a) Warum kühlt Pentan stärker ab als Hexan und Heptan? (b) Warum kühlt Butanol viel weniger ab als das gleich grosse Pentan? (c) Warum kühlt Wasser kaum ab, obwohl seine Moleküle die kleinsten sind?"></div>
+  </div>
+
   <div class="quiz-section">
     <div class="quiz-header"><div class="quiz-icon">?</div><div class="quiz-title">Verständnischeck – Lektion 11–12</div></div>
     <div class="quiz-sub">Sofortiges Feedback · keine Bewertung · nur für Sie</div>
@@ -239,7 +307,7 @@
 
   <h4>Aufgaben zu Lektion 11–12</h4>
   <div class="task-links">
-    <div class="task-card print">
+    <div class="task-card print" data-variante="DL6:labor">
       <div class="task-card-icon">&#128196;</div>
       <div class="task-card-title">Auswertung Verdunstungskälte</div>
       <div class="task-card-desc">Beantworten Sie die Auswertungsfragen auf dem Laborblatt (Hausaufgabe).</div>
@@ -985,7 +1053,199 @@ document.querySelectorAll('.kt').forEach(k => {
   });
 })();
 
+/* ================= L11 (Variante ohne Labor): Messstation Verdunstungskälte ================= */
+(function () {
+  const chart = $id('vkChart'); if (!chart) return;
+  const app = $id('vkApparat'), NS = 'http://www.w3.org/2000/svg';
+  const T0 = 22.0, TMAX = 180;
+  // dT: Abkühlung in K · tau: Abkühlzeit in s · dry: Filterpapier trocken nach … s (null = nicht innerhalb 3 min)
+  const STOFFE = [
+    { id: 'pentan',   g: 'Alkane',   n: 'Pentan',   f: 'C<sub>5</sub>H<sub>12</sub>', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>', M: 72, dT: 17.2, tau: 11, dry: 55,  c: '#c2410c' },
+    { id: 'hexan',    g: 'Alkane',   n: 'Hexan',    f: 'C<sub>6</sub>H<sub>14</sub>', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>', M: 86, dT: 11.8, tau: 14, dry: 95,  c: '#ea8a3c' },
+    { id: 'heptan',   g: 'Alkane',   n: 'Heptan',   f: 'C<sub>7</sub>H<sub>16</sub>', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>', M: 100, dT: 7.0, tau: 18, dry: null, c: '#e9b949' },
+    { id: 'methanol', g: 'Alkohole', n: 'Methanol', f: 'CH<sub>3</sub>OH', hs: 'CH<sub>3</sub>–OH', M: 32, dT: 13.0, tau: 13, dry: 110, c: '#1d4ed8' },
+    { id: 'ethanol',  g: 'Alkohole', n: 'Ethanol',  f: 'C<sub>2</sub>H<sub>5</sub>OH', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–OH', M: 46, dT: 9.0, tau: 16, dry: 165, c: '#3b82c4' },
+    { id: 'propanol', g: 'Alkohole', n: 'Propanol', f: 'C<sub>3</sub>H<sub>7</sub>OH', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–OH', M: 60, dT: 5.0, tau: 20, dry: null, c: '#6aa5d8' },
+    { id: 'butanol',  g: 'Alkohole', n: 'Butanol',  f: 'C<sub>4</sub>H<sub>9</sub>OH', hs: 'CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–OH', M: 74, dT: 2.4, tau: 24, dry: null, c: '#86b3dc' },
+    { id: 'aceton',   g: 'Weitere',  n: 'Aceton',   f: 'CH<sub>3</sub>COCH<sub>3</sub>', hs: 'CH<sub>3</sub>–CO–CH<sub>3</sub> &nbsp;(C=O-Doppelbindung)', M: 58, dT: 13.6, tau: 12, dry: 75, c: '#7c3aed' },
+    { id: 'wasser',   g: 'Weitere',  n: 'Wasser',   f: 'H<sub>2</sub>O', hs: 'H–O–H', M: 18, dT: 3.4, tau: 22, dry: null, c: '#2b7f7a' }
+  ];
+  const byId = Object.fromEntries(STOFFE.map(s => [s.id, s]));
+
+  // Temperaturverlauf mit kleinem, reproduzierbarem Messrauschen
+  function rausch(seed, t) { const x = Math.sin(seed * 12.9898 + t * 78.233) * 43758.5453; return (x - Math.floor(x) - 0.5) * 0.12; }
+  function temp(s, t) {
+    if (t <= 0) return T0;
+    const ab = (tt) => T0 - s.dT * (1 - Math.exp(-tt / s.tau));
+    let T;
+    if (s.dry && t > s.dry) { const Td = ab(s.dry); T = T0 - (T0 - Td) * Math.exp(-(t - s.dry) / 32); }
+    else T = ab(t);
+    return T + rausch(s.M, Math.round(t));
+  }
+  function kurve(s) { const pts = []; for (let t = 0; t <= TMAX; t += 2) pts.push([t, +temp(s, t).toFixed(1)]); return pts; }
+
+  const st = store.verdSim = store.verdSim || { gemessen: [], wahl: 'pentan' };
+  let wahl = st.wahl || 'pentan', laeuft = null;
+
+  // ---------- Stoffauswahl ----------
+  const box = $id('vkStoffe');
+  ['Alkane', 'Alkohole', 'Weitere'].forEach(g => {
+    const d = document.createElement('div'); d.className = 'vk-gruppe';
+    d.innerHTML = '<span class="vk-glabel">' + g + '</span>' + STOFFE.filter(s => s.g === g).map(s =>
+      '<button type="button" class="tool-btn vk-stoff" data-s="' + s.id + '"><i style="background:' + s.c + '"></i>' + s.n + '</button>').join('');
+    box.appendChild(d);
+  });
+  function zeigeWahl() {
+    box.querySelectorAll('.vk-stoff').forEach(b => {
+      b.classList.toggle('chosen', b.dataset.s === wahl);
+      b.classList.toggle('vk-done', st.gemessen.includes(b.dataset.s));
+    });
+    const s = byId[wahl];
+    $id('vkInfo').innerHTML = '<strong>' + s.n + '</strong> · <span class="f">' + s.f + '</span> · ' + s.hs + ' · ' + s.M + '&nbsp;g/mol';
+  }
+  box.addEventListener('click', e => {
+    const b = e.target.closest('.vk-stoff'); if (!b || laeuft) return;
+    wahl = b.dataset.s; st.wahl = wahl; saveStore(); zeigeWahl(); zeichneApparat(T0, 0, false);
+  });
+
+  // ---------- Diagramm ----------
+  const X0 = 52, X1 = 540, Y0 = 20, Y1 = 280, TMIN_ACHSE = 0, TMAX_ACHSE = 25;
+  const sx = t => X0 + (t / TMAX) * (X1 - X0);
+  const sy = T => Y1 - ((T - TMIN_ACHSE) / (TMAX_ACHSE - TMIN_ACHSE)) * (Y1 - Y0);
+  const el = (tag, at, parent) => { const n = document.createElementNS(NS, tag); for (const k in at) n.setAttribute(k, at[k]); (parent || chart).appendChild(n); return n; };
+  function achsen() {
+    chart.innerHTML = '';
+    for (let T = 0; T <= 25; T += 5) {
+      el('line', { x1: X0, x2: X1, y1: sy(T), y2: sy(T), class: 'vk-grid' });
+      el('text', { x: X0 - 8, y: sy(T) + 4, 'text-anchor': 'end', class: 'vk-ax' }).textContent = T;
+    }
+    for (let t = 0; t <= TMAX; t += 30) {
+      el('line', { x1: sx(t), x2: sx(t), y1: Y0, y2: Y1, class: 'vk-grid' });
+      el('text', { x: sx(t), y: Y1 + 18, 'text-anchor': 'middle', class: 'vk-ax' }).textContent = t;
+    }
+    el('line', { x1: X0, x2: X1, y1: Y1, y2: Y1, class: 'vk-axis' });
+    el('line', { x1: X0, x2: X0, y1: Y0, y2: Y1, class: 'vk-axis' });
+    el('text', { x: (X0 + X1) / 2, y: Y1 + 36, 'text-anchor': 'middle', class: 'vk-axt' }).textContent = 'Zeit in s';
+    el('text', { x: 14, y: (Y0 + Y1) / 2, 'text-anchor': 'middle', class: 'vk-axt', transform: 'rotate(-90 14 ' + (Y0 + Y1) / 2 + ')' }).textContent = 'Temperatur in °C';
+    el('g', { id: 'vkKurven' }); el('g', { id: 'vkCursor' });
+  }
+  const pfad = pts => pts.map((p, i) => (i ? 'L' : 'M') + sx(p[0]).toFixed(1) + ' ' + sy(p[1]).toFixed(1)).join(' ');
+  function zeichneKurven(teil) {
+    const g = $id('vkKurven'); g.innerHTML = '';
+    st.gemessen.forEach(id => {
+      if (teil && teil.id === id) return;
+      const s = byId[id];
+      el('path', { d: pfad(kurve(s)), stroke: s.c, class: 'vk-kurve' }, g);
+    });
+    if (teil) el('path', { d: pfad(kurve(teil.s).filter(p => p[0] <= teil.t)), stroke: teil.s.c, class: 'vk-kurve vk-live' }, g);
+  }
+
+  // Ablesen mit der Maus
+  chart.addEventListener('pointermove', e => {
+    if (!st.gemessen.length || laeuft) return;
+    const r = chart.getBoundingClientRect(), x = (e.clientX - r.left) * 560 / r.width;
+    const t = Math.round(Math.max(0, Math.min(TMAX, (x - X0) / (X1 - X0) * TMAX)) / 2) * 2;
+    const g = $id('vkCursor'); g.innerHTML = '';
+    el('line', { x1: sx(t), x2: sx(t), y1: Y0, y2: Y1, class: 'vk-cursor' }, g);
+    const werte = st.gemessen.map(id => [byId[id], kurve(byId[id]).find(p => p[0] === t)[1]]).sort((a, b) => b[1] - a[1]);
+    const bx = sx(t) > 380 ? sx(t) - 148 : sx(t) + 8, h = 18 + werte.length * 15;
+    el('rect', { x: bx, y: Y0 + 4, width: 140, height: h, rx: 6, class: 'vk-tip' }, g);
+    el('text', { x: bx + 8, y: Y0 + 18, class: 'vk-tipt' }, g).textContent = 't = ' + t + ' s';
+    werte.forEach(([s, T], i) => {
+      el('circle', { cx: sx(t), cy: sy(T), r: 3.5, fill: s.c }, g);
+      el('rect', { x: bx + 8, y: Y0 + 26 + i * 15, width: 8, height: 8, fill: s.c }, g);
+      el('text', { x: bx + 22, y: Y0 + 34 + i * 15, class: 'vk-tipt' }, g).textContent = s.n + ': ' + T.toFixed(1) + ' °C';
+    });
+  });
+  chart.addEventListener('pointerleave', () => { const g = $id('vkCursor'); if (g) g.innerHTML = ''; });
+
+  // ---------- Apparat: Sensor mit Filterpapier und Anzeige ----------
+  let dampf = [];
+  function zeichneApparat(T, rate, nass) {
+    const s = byId[wahl];
+    app.innerHTML = `
+      <rect x="20" y="8" width="110" height="44" rx="8" class="vk-display"/>
+      <text x="75" y="38" text-anchor="middle" class="vk-display-t">${T.toFixed(1)} °C</text>
+      <line x1="75" y1="52" x2="75" y2="70" class="vk-kabel"/>
+      <rect x="69" y="70" width="12" height="120" rx="5" class="vk-sensor"/>
+      <rect x="64" y="150" width="22" height="58" rx="4" fill="${nass ? s.c : '#f4f1ea'}" fill-opacity="${nass ? 0.35 : 1}" class="vk-papier"/>
+      <text x="75" y="248" text-anchor="middle" class="vk-ax">Filterpapier</text>
+      <g id="vkDampf"></g>`;
+    const g = app.querySelector('#vkDampf');
+    dampf.forEach(d => { const c = document.createElementNS(NS, 'circle'); c.setAttribute('cx', d.x); c.setAttribute('cy', d.y); c.setAttribute('r', 2.6); c.setAttribute('fill', s.c); c.setAttribute('opacity', d.o); g.appendChild(c); });
+  }
+
+  // ---------- Messung ----------
+  function messen() {
+    if (laeuft) return;
+    const s = byId[wahl];
+    st.gemessen = st.gemessen.filter(x => x !== s.id);
+    const start = performance.now(), DAUER = 9000; dampf = [];
+    $id('vkStart').disabled = true; $id('vkStatus').textContent = 'Messung läuft: ' + s.n + ' …';
+    function schritt(now) {
+      const t = Math.min(TMAX, (now - start) / DAUER * TMAX);
+      const T = temp(s, t), nass = !s.dry || t < s.dry;
+      // Dampfteilchen: Rate proportional zur Abkühlung, solange das Papier nass ist
+      if (nass && Math.random() < s.dT / 18) dampf.push({ x: 66 + Math.random() * 18, y: 150 + Math.random() * 56, o: 0.9 });
+      dampf.forEach(d => { d.y -= 1.2; d.x += (Math.random() - 0.5) * 2.4; d.o -= 0.012; });
+      dampf = dampf.filter(d => d.o > 0 && d.y > 60);
+      zeichneApparat(T, 0, nass);
+      zeichneKurven({ id: s.id, s, t });
+      if (t < TMAX) { laeuft = requestAnimationFrame(schritt); return; }
+      laeuft = null; dampf = [];
+      st.gemessen.push(s.id); saveStore();
+      zeichneKurven(); tabelle(); zeigeWahl(); zeichneApparat(temp(s, TMAX), 0, nass);
+      $id('vkStart').disabled = false;
+      $id('vkStatus').textContent = st.gemessen.length + ' von 9 Stoffen gemessen.';
+    }
+    laeuft = requestAnimationFrame(schritt);
+  }
+  function tabelle() {
+    const tb = $id('vkTabelle');
+    if (!st.gemessen.length) { tb.innerHTML = '<tr><td colspan="6" class="vk-leer">Noch keine Messung. Wählen Sie einen Stoff und starten Sie die Messung.</td></tr>'; return; }
+    tb.innerHTML = st.gemessen.map(id => {
+      const s = byId[id], tmin = Math.min(...kurve(s).map(p => p[1]));
+      return '<tr><td><i class="vk-swatch" style="background:' + s.c + '"></i></td><td><strong>' + s.n + '</strong></td><td class="vk-hs">' + s.hs + '</td><td>' + s.M + ' g/mol</td><td>' + tmin.toFixed(1) + ' °C</td><td><strong>' + (T0 - tmin).toFixed(1) + ' K</strong></td></tr>';
+    }).join('');
+  }
+  $id('vkStart').addEventListener('click', messen);
+  $id('vkReset').addEventListener('click', () => {
+    if (laeuft) return;
+    st.gemessen = []; saveStore(); zeichneKurven(); tabelle(); zeigeWahl(); $id('vkStatus').textContent = '';
+  });
+
+  achsen(); zeichneKurven(); tabelle(); zeigeWahl(); zeichneApparat(T0, 0, false);
+  if (st.gemessen.length) $id('vkStatus').textContent = st.gemessen.length + ' von 9 Stoffen gemessen.';
+})();
+
+renderChoices('vkFragen', [
+  { p: '<strong>Alkane:</strong> Vergleichen Sie Pentan, Hexan und Heptan. Was stellen Sie fest?', a: 'gross',
+    options: [{ v: 'gross', l: 'Je grösser das Molekül, desto weniger kühlt der Sensor ab.' }, { v: 'klein', l: 'Je grösser das Molekül, desto stärker kühlt der Sensor ab.' }, { v: 'egal', l: 'Die Grösse der Moleküle spielt keine Rolle.' }],
+    ok: 'Richtig. Grosse Alkan-Moleküle halten stärker zusammen und verdunsten langsamer. Alkane sind unpolar – trotzdem ziehen sie sich an. Wie das geht, sehen Sie in 11.4.',
+    no: 'Schauen Sie ins Messprotokoll: Ordnen Sie die drei Alkane nach ihrer molaren Masse und vergleichen Sie ΔT.' },
+  { p: '<strong>Alkohole:</strong> Gilt derselbe Trend auch für Methanol, Ethanol, Propanol und Butanol?', a: 'ja',
+    options: [{ v: 'ja', l: 'Ja – auch hier kühlen die grösseren Moleküle weniger ab.' }, { v: 'nein', l: 'Nein – bei den Alkoholen ist es umgekehrt.' }],
+    ok: 'Genau. Die Grösse des Moleküls wirkt bei allen Stoffen: Mehr Elektronen und mehr Oberfläche bedeuten mehr Anziehung.',
+    no: 'Vergleichen Sie ΔT von Methanol (32 g/mol) bis Butanol (74 g/mol).' },
+  { p: '<strong>Pentan gegen Butanol:</strong> Die Moleküle sind fast gleich gross. Trotzdem kühlt Butanol viel weniger ab. Was schliessen Sie daraus?', a: 'oh',
+    options: [{ v: 'oh', l: 'Zwischen Butanol-Molekülen wirkt eine zusätzliche, starke Anziehung. Sie muss mit der OH-Gruppe zu tun haben.' }, { v: 'masse', l: 'Butanol ist 2 g/mol schwerer – das erklärt den Unterschied.' }, { v: 'fehler', l: 'Das muss ein Messfehler sein.' }],
+    ok: 'Richtig. 2 g/mol Unterschied können das nicht erklären. Die OH-Gruppe macht den Unterschied – diese Anziehung lernen Sie in 11.5 als Wasserstoffbrücke kennen.',
+    no: 'Bei den Alkanen ändert ΔT um etwa 5 K pro 14 g/mol. Kann der Unterschied von 2 g/mol eine Differenz von fast 15 K erklären?' },
+  { p: '<strong>Aceton gegen Pentan:</strong> Aceton-Moleküle sind kleiner als Pentan-Moleküle und kühlen trotzdem weniger ab. Was schliessen Sie daraus?', a: 'polar',
+    options: [{ v: 'polar', l: 'Aceton-Moleküle ziehen sich zusätzlich an – die C=O-Bindung ist polar, das Molekül hat einen positiven und einen negativen Pol.' }, { v: 'klein', l: 'Kleine Moleküle verdunsten grundsätzlich langsamer.' }, { v: 'oh', l: 'Aceton hat eine OH-Gruppe.' }],
+    ok: 'Genau. Aceton ist ein Dipol. Die Pole benachbarter Moleküle ziehen sich an – mehr dazu in 11.3.',
+    no: 'Kleine Moleküle verdunsten eher schneller (vgl. Alkane). Und schauen Sie die Halbstrukturformel von Aceton genau an: Gibt es dort ein O–H?' },
+  { p: '<strong>Aceton gegen Propanol:</strong> Beide sind etwa gleich schwer (58 und 60 g/mol). Welche zusätzliche Anziehung ist stärker?', a: 'oh',
+    options: [{ v: 'oh', l: 'Die Anziehung durch die OH-Gruppe (Propanol)' }, { v: 'co', l: 'Die Anziehung durch die polare C=O-Gruppe (Aceton)' }, { v: 'gleich', l: 'Beide sind gleich stark.' }],
+    ok: 'Richtig. Propanol kühlt viel weniger ab als Aceton. Die Anziehung über die OH-Gruppe ist stärker als die zwischen gewöhnlichen Dipolen.',
+    no: 'Welcher der beiden Stoffe kühlt weniger ab – hält also stärker zusammen?' },
+  { p: '<strong>Wasser:</strong> Wasser hat die kleinsten Moleküle (18 g/mol) und kühlt trotzdem fast so wenig ab wie Butanol. Was erklärt das am besten?', a: 'zwei',
+    options: [{ v: 'zwei', l: 'Ein Wassermolekül hat zwei O–H-Bindungen und zwei freie Elektronenpaare. Es kann besonders viele starke Anziehungen zu Nachbarn bilden.' }, { v: 'schwer', l: 'Wassermoleküle sind besonders schwer.' }, { v: 'ion', l: 'Wasser besteht aus Ionen.' }],
+    ok: 'Genau. In 11.5 sehen Sie, wie ein Wassermolekül mit bis zu vier Nachbarn verbunden ist.',
+    no: 'Wasser ist das leichteste Molekül der Liste und besteht aus Molekülen, nicht aus Ionen. Zählen Sie die O–H-Bindungen.' }
+]);
+
 </script>
-<script src="freigabe.js"></script>
+<script src="freigabe.js?v=20261201a"></script>
 </body>
 </html>

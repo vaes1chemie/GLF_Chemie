@@ -6,5 +6,8 @@
                   "2": { "DL3": "frei", "DL4": "frei", "DL5": "gesperrt" },
                   "3": { "DL6": "gesperrt", "DL7": "gesperrt" },
                   "4": { "DL8": "gesperrt", "DL9": "gesperrt" } }
+  },
+  "varianten": {
+    "struktur": { "DL6": "ohne-labor" }
   }
 }

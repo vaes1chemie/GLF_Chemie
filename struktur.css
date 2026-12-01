@@ -583,3 +583,38 @@ section { animation: fadeUp 0.4s ease-out both; }
 .zb-hinweis { font-size: 0.78rem; color: var(--text-light, #9c9891); }
 .zb-radier.aktiv { background: var(--bg-alt, #f3f1ee); border-color: var(--text, #1a1a1a); }
 .zeichen-box canvas:focus { outline: none; }
+
+/* ---------- Varianten pro Klasse (freigabe.json → "varianten") ---------- */
+[data-variante]:not(.var-aktiv) { display: none !important; }
+
+/* ---------- Messstation Verdunstungskälte ---------- */
+.vk-gruppen { display: flex; flex-direction: column; gap: 6px; }
+.vk-gruppe { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.vk-glabel { font-size: 0.74rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); width: 72px; }
+.vk-stoff { display: inline-flex; align-items: center; gap: 6px; }
+.vk-stoff i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.vk-stoff.vk-done::after { content: '✓'; font-size: 0.75rem; color: var(--accent); margin-left: 2px; }
+.vk-info { margin: 10px 0 4px; font-size: 0.88rem; color: var(--text-muted); }
+.vk-stage { display: grid; grid-template-columns: 120px 1fr; gap: 12px; align-items: center; margin-top: 6px; }
+.vk-apparat { width: 100%; height: auto; }
+.vk-chart { width: 100%; height: auto; display: block; touch-action: none; }
+.vk-grid { stroke: #ece8e1; stroke-width: 1; }
+.vk-axis { stroke: #8a837b; stroke-width: 1.2; }
+.vk-ax { font-size: 11px; fill: #6b6560; font-family: var(--sans); }
+.vk-axt { font-size: 12px; fill: #4a4540; font-family: var(--sans); font-weight: 600; }
+.vk-kurve { fill: none; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+.vk-live { stroke-width: 3; }
+.vk-cursor { stroke: #8a837b; stroke-dasharray: 3 3; }
+.vk-tip { fill: rgba(255,255,255,0.95); stroke: #e5e2dd; }
+.vk-tipt { font-size: 11px; fill: #2d2a26; font-family: var(--sans); }
+.vk-display { fill: #1f2a2a; }
+.vk-display-t { font-family: 'DM Mono', ui-monospace, monospace; font-size: 17px; fill: #8fe3d6; }
+.vk-kabel { stroke: #6b6560; stroke-width: 3; }
+.vk-sensor { fill: #b8b2a8; }
+.vk-papier { stroke: #cfc8bc; stroke-width: 1; }
+.vk-status { font-size: 0.86rem; color: var(--text-muted); }
+.vk-swatch { display: inline-block; width: 12px; height: 12px; border-radius: 50%; }
+.vk-hs { font-size: 0.82rem; white-space: nowrap; }
+.vk-leer { color: var(--text-muted); font-style: italic; text-align: center; }
+.vk-tabelle td { white-space: nowrap; }
+@media (max-width: 640px) { .vk-stage { grid-template-columns: 1fr; } .vk-apparat { max-width: 90px; margin: 0 auto; display: block; } .vk-glabel { width: 100%; } }

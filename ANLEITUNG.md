@@ -31,6 +31,21 @@ Statt eines Werts für die ganze Phase kann man jede Doppellektion einzeln freig
 | 3 Moleküle | `DL6` (L11–12, Labor) · `DL7` (L13 + L14) |
 | 4 Lösen und Mischen | `DL8` (L15–16, Labor) · `DL9` (L17 + L18) |
 
+### Varianten pro Klasse (z. B. mit oder ohne Labor)
+Für einzelne Doppellektionen gibt es zwei Fassungen. Welche eine Klasse sieht, steht in `freigabe.json` unter `"varianten"`:
+
+```json
+  "varianten": {
+    "struktur": { "DL6": "ohne-labor" }
+  }
+```
+
+| Thema | DL | Werte |
+|---|---|---|
+| struktur | `DL6` (L11–12) | `"labor"` (Standard): Verdunstungskälte im Labor, Halbklassen · `"ohne-labor"`: Simulation der Messstation mit 9 Stoffen, Auswertung auf der Website (11.1 und 11.7), alles selbstständig |
+
+Fehlt der Eintrag, sieht die Klasse die Standardfassung (`"labor"`).
+
 **Atombau** (jede Lektion ist eine Einzellektion, zwei bilden eine Doppellektion):
 
 | Phase | Doppellektionen |

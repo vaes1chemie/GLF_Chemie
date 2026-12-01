@@ -50,6 +50,12 @@
     const dlFrei = (t, n, dl) => { const w = wert(t, n); return (w && typeof w === 'object') ? istFrei(w[dl]) : istFrei(w); };
     const dlDatum = (t, n, dl) => { const w = wert(t, n); const v = (w && typeof w === 'object') ? w[dl] : w; return (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v)) ? v : ''; };
 
+    // Varianten (z. B. DL6 mit oder ohne Labor): <el data-variante="DL6:labor">; Standard = erste Variante im Dokument
+    const varianten = ((cfg && cfg.varianten) || {})[thema] || {};
+    const gruppen = {};
+    document.querySelectorAll('[data-variante]').forEach(el => { const [g, v] = el.dataset.variante.split(':'); (gruppen[g] = gruppen[g] || []).push([el, v]); });
+    Object.keys(gruppen).forEach(g => { const wahl = varianten[g] || gruppen[g][0][1]; gruppen[g].forEach(([el, v]) => el.classList.toggle('var-aktiv', v === wahl)); });
+
     // Aktuelle Seite gesperrt?
     if (thema && !frei(thema, phase)) {
       overlay('Noch nicht freigeschaltet', 'Diese Phase ist für Ihre Klasse noch nicht freigegeben. Ihre Lehrperson schaltet sie frei, sobald Sie im Unterricht so weit sind.');
