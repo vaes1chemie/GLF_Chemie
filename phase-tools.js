@@ -130,6 +130,7 @@ function renderChoices(container, items, options) {
       q.querySelectorAll('.tool-btn').forEach(b => b.classList.remove('selected-correct', 'selected-wrong'));
       btn.classList.add(correct ? 'selected-correct' : 'selected-wrong');
       q.querySelectorAll('.tool-feedback').forEach(f => f.classList.remove('show'));
+      if (!correct) { const o = (items[i].options || options).find(x => x.v === btn.dataset.v); q.querySelector('.tool-feedback.wrong').innerHTML = (o && o.fb) || items[i].no; }
       q.querySelector('.tool-feedback.' + (correct ? 'correct' : 'wrong')).classList.add('show');
       if (correct) {
         q.dataset.locked = '1'; q.querySelectorAll('.tool-btn').forEach(b => { if (b !== btn) b.style.opacity = '0.45'; });

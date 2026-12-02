@@ -567,7 +567,7 @@
 
 <script>window.PAGE = { key: 'struktur-3', forms: 'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=rQuDwrIivEKqXe-HgrWYGz2j0qfMSOpEqRiOQYLBt2dUQVkxN0lFQlNXUlJGVUlGR1NLSVVDVDNPUS4u' };</script>
 <script src="zeichenfeld.js?v=20261120d"></script>
-<script src="phase-tools.js?v=20261125a"></script>
+<script src="phase-tools.js?v=20261202a"></script>
 <script>
 /* ================= L8: Verdunstungskälte ================= */
 renderChoices('verdFragen', [
@@ -1221,7 +1221,7 @@ document.querySelectorAll('.kt').forEach(k => {
 
 renderChoices('vkFragen', [
   { p: '<strong>Die Messdaten lesen:</strong> Pentan kühlt den Sensor stärker ab als Heptan. Was bedeutet das für die Anziehung zwischen den Molekülen?', a: 'schwach',
-    options: [{ v: 'schwach', l: 'Pentan-Moleküle ziehen sich schwächer an als Heptan-Moleküle.' }, { v: 'stark', l: 'Pentan-Moleküle ziehen sich stärker an als Heptan-Moleküle.' }, { v: 'nichts', l: 'Die Abkühlung sagt nichts über die Anziehung aus.' }],
+    options: [{ v: 'schwach', l: 'Pentan-Moleküle ziehen sich schwächer an als Heptan-Moleküle.' }, { v: 'stark', l: 'Pentan-Moleküle ziehen sich stärker an, denn es braucht mehr Energie, sie zu trennen – das kühlt stärker.', fb: 'Nicht ganz: Pro Molekül braucht es bei starker Anziehung zwar mehr Energie, aber dafür verdunsten viel weniger Moleküle pro Sekunde. Entscheidend ist die Verdunstungsgeschwindigkeit: Pentan verdunstet schnell, nimmt dem Sensor daher viel Energie weg und kühlt stärker. Ein grosses ΔT bedeutet also schwache Anziehung.' }, { v: 'nichts', l: 'Die Abkühlung sagt nichts über die Anziehung aus.' }],
     ok: 'Genau – und das ist der Schlüssel für alle weiteren Fragen: <strong>schwache Anziehung</strong> → die Moleküle reissen sich leicht von ihren Nachbarn los → <strong>viele Moleküle verdunsten pro Sekunde</strong> → sie nehmen dem Sensor viel Energie weg → <strong>starke Abkühlung</strong>. Ein grosses ΔT bedeutet also schwache Anziehung, ein kleines ΔT starke Anziehung.',
     no: 'Denken Sie an ein einzelnes Molekül an der Oberfläche: Was muss es überwinden, um zu verdunsten? Und wenn das leicht geht – verdunsten dann viele oder wenige Moleküle pro Sekunde? Jedes verdunstende Molekül nimmt dem Sensor Energie weg.' },
   { p: '<strong>Der Kurvenverlauf:</strong> Bei Pentan steigt die Temperatur nach etwa einer Minute wieder an, bei Butanol bleibt sie tief. Woran liegt das?', a: 'weg',
