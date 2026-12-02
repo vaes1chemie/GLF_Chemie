@@ -125,7 +125,7 @@ function renderChoices(container, items, options) {
     const key = container.id + ':' + items[i].p.replace(/<[^>]+>/g, '');
     q.addEventListener('click', e => {
       const btn = e.target.closest('.tool-btn');
-      if (!btn || q.dataset.locked) return;
+      if (!btn) return;
       const correct = btn.dataset.v === items[i].a;
       q.querySelectorAll('.tool-btn').forEach(b => b.classList.remove('selected-correct', 'selected-wrong'));
       btn.classList.add(correct ? 'selected-correct' : 'selected-wrong');
@@ -133,7 +133,6 @@ function renderChoices(container, items, options) {
       if (!correct) { const o = (items[i].options || options).find(x => x.v === btn.dataset.v); q.querySelector('.tool-feedback.wrong').innerHTML = (o && o.fb) || items[i].no; }
       q.querySelector('.tool-feedback.' + (correct ? 'correct' : 'wrong')).classList.add('show');
       if (correct) {
-        q.dataset.locked = '1'; q.querySelectorAll('.tool-btn').forEach(b => { if (b !== btn) b.style.opacity = '0.45'; });
         store.tool = store.tool || {}; store.tool[key] = btn.dataset.v; saveStore();
       }
     });
