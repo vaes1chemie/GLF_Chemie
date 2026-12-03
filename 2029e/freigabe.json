@@ -4,7 +4,7 @@
     "atombau":  { "1": "frei", "2": "frei", "3": "frei", "4": "frei" },
     "struktur": { "1": "frei",
                   "2": { "DL3": "frei", "DL4": "frei", "DL5": "frei" },
-                  "3": { "DL6": "gesperrt", "DL7": "gesperrt" },
+                  "3": { "DL6": "frei", "DL7": "gesperrt" },
                   "4": { "DL8": "gesperrt", "DL9": "gesperrt" } }
   },
   "varianten": {
